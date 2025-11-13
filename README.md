@@ -10,3 +10,5 @@ Además, cuenta con **tests unitarios** que cubren los flujos principales de la 
 El proyecto aplica **Clean Architecture**, organizando la solución en capas bien definidas (API, Application, Domain, Infrastructure y Tests).  
 Dentro de la capa `Application`, se adopta el **patrón Feature Folder** —también conocido como **Vertical Slice Architecture**— que agrupa todo lo relacionado con una misma funcionalidad en una única carpeta (comandos, queries, handlers y validadores).
 
+La API implementa el patrón Result, que permite estandarizar las respuestas y centralizar el manejo de errores en toda la aplicación.
+Cada operación devuelve un objeto Result<T> que indica explícitamente si la ejecución fue exitosa (IsSuccess = true) o si ocurrió un error, junto con el mensaje y los datos correspondientes.
