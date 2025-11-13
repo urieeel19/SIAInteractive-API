@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>SIAInteractive.API</name>
+    </assembly>
+    <members>
+        <member name="M:SIAInteractive.API.Controllers.CategoriesController.Get">
+            <summary>
+            Obtiene todas las categorías.
+            </summary>
+        </member>
+        <member name="M:SIAInteractive.API.Controllers.ProductsController.Get">
+            <summary>
+            Obtiene todos los productos con sus categorías.
+            </summary>
+        </member>
+        <member name="M:SIAInteractive.API.Controllers.ProductsController.Get(System.Int32)">
+            <summary>
+            Obtiene un producto por su Id.
+            </summary>
+        </member>
+        <member name="M:SIAInteractive.API.Controllers.ProductsController.Create(SIAInteractive.Application.Products.Commands.CreateProduct.CreateProductCommand)">
+            <summary>
+            Crea un nuevo producto.
+            </summary>
+        </member>
+        <member name="M:SIAInteractive.API.Controllers.ProductsController.Update(System.Int32,SIAInteractive.Application.Products.Commands.UpdateProduct.UpdateProductCommand)">
+            <summary>
+            Actualiza un producto existente.
+            </summary>
+        </member>
+        <member name="M:SIAInteractive.API.Controllers.ProductsController.Delete(System.Int32)">
+            <summary>
+            Elimina un producto por su Id.
+            </summary>
+        </member>
+    </members>
+</doc>

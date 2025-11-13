@@ -1,0 +1,17 @@
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Infrastructure\bin\Debug\net9.0\SIAInteractive.Infrastructure.deps.json
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Infrastructure\bin\Debug\net9.0\SIAInteractive.Infrastructure.runtimeconfig.json
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Infrastructure\bin\Debug\net9.0\SIAInteractive.Infrastructure.dll
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Infrastructure\bin\Debug\net9.0\SIAInteractive.Infrastructure.pdb
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Infrastructure\bin\Debug\net9.0\SIAInteractive.Domain.dll
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Infrastructure\bin\Debug\net9.0\SIAInteractive.Domain.pdb
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Infrastructure\obj\Debug\net9.0\SIAInteractive.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Infrastructure\obj\Debug\net9.0\SIAInteractive.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Infrastructure\obj\Debug\net9.0\SIAInteractive.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Infrastructure\obj\Debug\net9.0\SIAInteractive.Infrastructure.AssemblyInfo.cs
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Infrastructure\obj\Debug\net9.0\SIAInteractive.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Infrastructure\obj\Debug\net9.0\SIAInter.CEDC628E.Up2Date
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Infrastructure\obj\Debug\net9.0\SIAInteractive.Infrastructure.dll
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Infrastructure\obj\Debug\net9.0\refint\SIAInteractive.Infrastructure.dll
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Infrastructure\obj\Debug\net9.0\SIAInteractive.Infrastructure.pdb
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Infrastructure\obj\Debug\net9.0\SIAInteractive.Infrastructure.genruntimeconfig.cache
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Infrastructure\obj\Debug\net9.0\ref\SIAInteractive.Infrastructure.dll

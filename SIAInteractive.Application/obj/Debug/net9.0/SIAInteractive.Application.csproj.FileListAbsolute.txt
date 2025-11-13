@@ -1,0 +1,15 @@
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Application\bin\Debug\net9.0\SIAInteractive.Application.deps.json
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Application\bin\Debug\net9.0\SIAInteractive.Application.dll
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Application\bin\Debug\net9.0\SIAInteractive.Application.pdb
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Application\bin\Debug\net9.0\SIAInteractive.Domain.dll
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Application\bin\Debug\net9.0\SIAInteractive.Domain.pdb
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Application\obj\Debug\net9.0\SIAInteractive.Application.csproj.AssemblyReference.cache
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Application\obj\Debug\net9.0\SIAInteractive.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Application\obj\Debug\net9.0\SIAInteractive.Application.AssemblyInfoInputs.cache
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Application\obj\Debug\net9.0\SIAInteractive.Application.AssemblyInfo.cs
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Application\obj\Debug\net9.0\SIAInteractive.Application.csproj.CoreCompileInputs.cache
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Application\obj\Debug\net9.0\SIAInter.98A4F383.Up2Date
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Application\obj\Debug\net9.0\SIAInteractive.Application.dll
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Application\obj\Debug\net9.0\refint\SIAInteractive.Application.dll
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Application\obj\Debug\net9.0\SIAInteractive.Application.pdb
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Application\obj\Debug\net9.0\ref\SIAInteractive.Application.dll

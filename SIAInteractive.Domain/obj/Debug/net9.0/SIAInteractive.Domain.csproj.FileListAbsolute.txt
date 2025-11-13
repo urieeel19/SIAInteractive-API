@@ -1,0 +1,11 @@
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Domain\bin\Debug\net9.0\SIAInteractive.Domain.deps.json
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Domain\bin\Debug\net9.0\SIAInteractive.Domain.dll
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Domain\bin\Debug\net9.0\SIAInteractive.Domain.pdb
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Domain\obj\Debug\net9.0\SIAInteractive.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Domain\obj\Debug\net9.0\SIAInteractive.Domain.AssemblyInfoInputs.cache
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Domain\obj\Debug\net9.0\SIAInteractive.Domain.AssemblyInfo.cs
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Domain\obj\Debug\net9.0\SIAInteractive.Domain.csproj.CoreCompileInputs.cache
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Domain\obj\Debug\net9.0\SIAInteractive.Domain.dll
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Domain\obj\Debug\net9.0\refint\SIAInteractive.Domain.dll
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Domain\obj\Debug\net9.0\SIAInteractive.Domain.pdb
+C:\Users\urubin\source\repos\SIAInteractive\SIAInteractive.Domain\obj\Debug\net9.0\ref\SIAInteractive.Domain.dll
